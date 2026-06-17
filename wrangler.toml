@@ -1,0 +1,14 @@
+name = "wed2c-proxy-worker"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# Change these if your upstream/storefront domains are different.
+[vars]
+WED2C_HOST = "handmade.wed2c.com"
+CUSTOM_HOST = "handmade.shopping.qzz.io"
+
+# Optional: after adding your domain/route in Cloudflare, uncomment and edit:
+# routes = [
+#   { pattern = "handmade.shopping.qzz.io/*", zone_name = "shopping.qzz.io" }
+# ]
